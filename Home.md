@@ -16,8 +16,8 @@ EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para 
 ---
 
 ## Equipo de trabajo y Roles  🧑‍💻🛠️ 
-- Juan Jose Arbelaez: Desarrollador
-- Daniel Leonardo Barreto: Arquitecto de Software
+- Juan Jose Arbelaez: Diseñador UI/UX
+- Daniel Leonardo Barreto: Arquitecto de Software y Desarrollador
 - Andrés Jose Castrillo: Q/A y Desarrollador
 - Luis Esteban Chaustre: Director de Proyecto
 - Alejandro Andres Martínez: Desarrollador y Analista de Sistemas
