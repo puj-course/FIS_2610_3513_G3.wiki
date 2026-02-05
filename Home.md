@@ -10,7 +10,7 @@ El trabajo colaborativo suele verse afectado por la falta de organización y seg
 
 EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para organizar, coordinar y dar seguimiento a tareas realizadas en equipo de forma simple y eficiente. Permite dividir responsabilidades, asignar fechas de entrega y visualizar el avance tanto individual como grupal, asegurando que todas las partes del trabajo mantengan coherencia dentro de un mismo proyecto. A través de listas, calendarios, indicadores de progreso y notificaciones claras, EntregaYa ayuda a los equipos a reducir el desorden, evitar retrasos y mejorar la calidad del resultado final, ofreciendo una experiencia de colaboración más transparente y equilibrada.
 
-Arbelaez, aca va la imagen
+![WhatsApp Image 2026-02-04 at 9 51 55 PM](https://github.com/user-attachments/assets/3716985f-f774-4a42-8801-2b6b5d5aa5b1)
 
 ---
 
