@@ -1,5 +1,6 @@
 # Startup: Scholar.ly 🧠🧠  
 
+Bienvenidos a la Wiki de Scholar.ly y la aplicación EntregaYa
 
 ---
 ## Problema Identificado 😵‍💫❌ 
