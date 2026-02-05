@@ -1,8 +1,5 @@
 # Startup: Scholar.ly 🧠🧠  
 
-## Nota Importante
-
-Estimado Juan Pablo, si se necesita hacer cambios en los repositorios, solicito respetuosamente notificar si se va a borrar el trabajo, aun más cuando este ya esta avanzado. Muchas Gracias. Att: Grupo 3
 
 ---
 ## Problema Identificado 😵‍💫❌ 
