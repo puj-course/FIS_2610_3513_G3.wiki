@@ -1,4 +1,4 @@
-# Startup: Scholar.ly 🧠🧠  
+# Startup: Scholar.ly 🧠🧠
 
 Bienvenidos a la Wiki de Scholar.ly y la aplicación EntregaYa
 
@@ -16,8 +16,22 @@ EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para 
 ---
 
 ## Equipo de trabajo y Roles  🧑‍💻🛠️ 
-- Juan Jose Arbelaez: Diseñador UI/UX
-- Daniel Leonardo Barreto: Arquitecto de Software y Desarrollador
-- Andrés Jose Castrillo: Q/A y Desarrollador
-- Luis Esteban Chaustre: Director de Proyecto
-- Alejandro Andres Martínez: Desarrollador y Analista de Sistemas
+
+- **Luis Esteban Chaustre**
+  - Rol Técnico: Director de Proyecto
+  - Rol SCRUM: SCRUM Master
+
+- **Daniel Leonardo Barreto**
+  - Rol Técnico: Arquitecto de Software y Desarrollador
+  - Rol SCRUM: Product Owner
+
+- **Juan Jose Arbelaez**  
+  - Rol Técnico: Diseñador UI/UX  
+
+- **Andrés José Castrillo**
+  - Rol Técnico: Q/A y Desarrollador
+  - Rol SCRUM: Sprint Planner y QA Lead
+
+- **Alejandro Andres Martínez**
+  - Rol Técnico: Desarrollador y Analista de Sistemas
+  - Rol SCRUM: Configuration Manager
