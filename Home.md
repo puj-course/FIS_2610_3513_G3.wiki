@@ -36,7 +36,7 @@ EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para 
   - Rol Técnico: Desarrollador y Analista de Sistemas
   - Rol SCRUM: Configuration Manager
 
-##🛠️ Herramientas y Tecnologías del Proyecto
+## 🛠️ Herramientas y Tecnologías del Proyecto
 
 Para el desarrollo del proyecto se emplearán las siguientes tecnologías:
 
