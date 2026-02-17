@@ -35,3 +35,21 @@ EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para 
 - **Alejandro Andres Martínez**
   - Rol Técnico: Desarrollador y Analista de Sistemas
   - Rol SCRUM: Configuration Manager
+
+🛠️ Herramientas y Tecnologías del Proyecto
+
+Para el desarrollo del proyecto se emplearán las siguientes tecnologías:
+
+Java como lenguaje de programación principal.
+
+Spring Boot como framework para la construcción del backend y la gestión de peticiones HTTP.
+
+PostgreSQL como sistema de gestión de base de datos relacional.
+
+Maven para la administración de dependencias y construcción del proyecto.
+
+Arquitectura MVC (Modelo–Vista–Controlador) para la organización estructurada del sistema.
+
+HTML y CSS para el desarrollo y diseño de la interfaz web.
+
+Estas herramientas permitirán desarrollar una aplicación web estructurada, escalable y organizada bajo buenas prácticas de desarrollo.
