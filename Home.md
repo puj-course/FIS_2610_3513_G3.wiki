@@ -87,6 +87,8 @@ Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
 
 **Juan Jose Arbelaez**  
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
+
+
 📧juanjarbelaez@javeriana.edu.co
 
 **Andrés José Castrillo**
