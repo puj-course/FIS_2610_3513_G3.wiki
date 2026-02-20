@@ -77,7 +77,7 @@ docker-compose up -d
 
 ## 🫂 Contacto 
 **Luis Esteban Chaustre**
-Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
+|Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
 📧chaustre.luis@javeriana.edu.co
 
 **Daniel Leonardo Barreto**
