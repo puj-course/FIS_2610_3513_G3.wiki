@@ -20,21 +20,26 @@ EntregaYa es una aplicación de gestión de trabajo colaborativo diseñada para 
 - **Luis Esteban Chaustre**
   - Rol Técnico: Director de Proyecto
   - Rol SCRUM: SCRUM Master
+  - GitHub / Perfil: (https://github.com/echaustre12) [echaustre12]
 
 - **Daniel Leonardo Barreto**
   - Rol Técnico: Arquitecto de Software y Desarrollador
   - Rol SCRUM: Product Owner
+  - GitHub / Perfil: (https://github.com/barretordaniel) [barretordaniel]
 
 - **Juan Jose Arbelaez**  
-  - Rol Técnico: Diseñador UI/UX  
+  - Rol Técnico: Diseñador UI/UX
+  - GitHub / Perfil: (https://github.com/Juanjoyt2) [Juanjoyt2]
 
 - **Andrés José Castrillo**
   - Rol Técnico: Q/A y Desarrollador
   - Rol SCRUM: Sprint Planner y QA Lead
+  - GitHub / Perfil: (https://github.com/andresj-castrillo) [andresj-castrillo]
 
 - **Alejandro Andres Martínez**
   - Rol Técnico: Desarrollador y Analista de Sistemas
   - Rol SCRUM: Configuration Manager
+  - GitHub / Perfil: (https://github.com/Silverweta20) [Silverweta20]
 
 ## 🛠️ Herramientas y Tecnologías del Proyecto
 
@@ -53,3 +58,19 @@ Para el desarrollo del proyecto se emplearán las siguientes tecnologías:
  - HTML y CSS para el desarrollo y diseño de la interfaz web.
 
 Estas herramientas permitirán desarrollar una aplicación web estructurada, escalable y organizada bajo buenas prácticas de desarrollo.
+
+## 🎶 Instalación y Ejecución
+Requisitos
+   - Docker y Docker-Compose
+   - Git
+   - Java 17+
+
+## Clonar repositorio
+```bash
+git clone https://github.com/puj-course/FIS_2610_3513_G3.git
+```
+
+## Ejecucion Docker
+```bash
+docker-compose up -d
+```
