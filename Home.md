@@ -78,13 +78,15 @@ docker-compose up -d
 ## 🫂 Contacto 
 
 **Luis Esteban Chaustre**
+
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
-📧chaustre.luis@javeriana.edu.co
+chaustre.luis@javeriana.edu.co
 
 
 
 
 **Daniel Leonardo Barreto**
+
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
 📧barreto.daniell@javeriana.edu.co
 
@@ -92,18 +94,21 @@ Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
 
 
 **Juan Jose Arbelaez**  
+
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
-📧juanjarbelaez@javeriana.edu.co
+juanjarbelaez@javeriana.edu.co
 
 
 
 
 **Andrés José Castrillo**
+
 Estudiante de Ingeniería en Sistemas y Mecatrónica, Pontificia Universidad Javeriana
-📧ancastrillo@javeriana.edu.co
+ancastrillo@javeriana.edu.co
 
 
 
 **Alejandro Andres Martínez**
+
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
 alejandroa.martinez@javeriana.edu.co
