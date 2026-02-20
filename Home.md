@@ -85,10 +85,13 @@ chaustre.luis@javeriana.edu.co
 
 
 
+
 **Daniel Leonardo Barreto**
 
 Estudiante de Ingeniería en Sistemas, Pontificia Universidad Javeriana
-📧barreto.daniell@javeriana.edu.co
+barreto.daniell@javeriana.edu.co
+
+
 
 
 
@@ -101,10 +104,14 @@ juanjarbelaez@javeriana.edu.co
 
 
 
+
+
 **Andrés José Castrillo**
 
 Estudiante de Ingeniería en Sistemas y Mecatrónica, Pontificia Universidad Javeriana
 ancastrillo@javeriana.edu.co
+
+
 
 
 
