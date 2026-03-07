@@ -1,3 +1,3 @@
 # Arquitectura y Diseño
 
-## #xfdfds
+## Estilo arquitectónico
