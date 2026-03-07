@@ -1,7 +1,6 @@
 # Diagramas del Sistema
 ## Diagrama de clases
-<img width="746" height="381" alt="entregaya" src="https://github.com/user-attachments/assets/069bcac8-9ddf-4e5d-87d0-5240e8cf9cb2" />
-## Diagrama de base de datos
+<img src="https://github.com/user-attachments/assets/95f7d768-2f18-4f95-a082-196cd473790a" width="300">## Diagrama de base de datos
 <img width="746" height="381" alt="Diagrama_DB_EntregaYa" src="https://github.com/user-attachments/assets/7664fa72-70a7-424e-84f7-69d815d37ab4" />
 ## Diagrama de componentes
 ## Diagrama de despliegue
