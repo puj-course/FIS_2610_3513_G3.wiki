@@ -27,6 +27,7 @@ Entidad-Relacion
 <img width="746" height="381" alt="Diagrama_DB_EntregaYa" src="https://github.com/user-attachments/assets/75ab6393-4ea0-4857-8963-c9ce901b3545" />
 
 ## Automatización
-GitHub Actions
-SonarQube
-Docker
+### GitHub Actions
+### SonarQube
+### Docker
+Dockerizar base de datos y pgAdmin
