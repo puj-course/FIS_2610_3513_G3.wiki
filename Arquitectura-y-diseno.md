@@ -23,6 +23,8 @@ Además, el uso de **Spring Boot** proporciona herramientas integradas para la g
 
 Esta arquitectura también permite modificar o extender componentes del sistema sin afectar significativamente a otras partes de la aplicación.
 
+<img width="2122" height="3060" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/a6b349f3-b4f7-44f1-824d-e316b09fd4fc" />
+
 ---
 
 ## Patrones de diseño utilizados
@@ -30,7 +32,7 @@ Esta arquitectura también permite modificar o extender componentes del sistema 
 Durante el desarrollo del sistema se utilizan varios patrones de diseño comunes en aplicaciones basadas en Spring Boot:
 
 **MVC (Model–View–Controller)**  
-Permite separar la lógica de negocio, la interfaz de usuario y la gestión de datos.![alt](url)
+Permite separar la lógica de negocio, la interfaz de usuario y la gestión de datos.
 
 ## Separación de capas
 
