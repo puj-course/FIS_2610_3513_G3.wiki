@@ -5,6 +5,6 @@
 ## 5.2 Diagrama de base de datos
 <img width="746" height="381" alt="Diagrama_DB_EntregaYa" src="https://github.com/user-attachments/assets/7664fa72-70a7-424e-84f7-69d815d37ab4" />
 
-## Diagrama de componentes
-## Diagrama de despliegue
-## Diagramas de comunicación (EBC)
+## 5.3 Diagrama de componentes
+## 5.4 Diagrama de despliegue
+## 5.5 Diagramas de comunicación (EBC)
