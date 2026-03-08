@@ -1,6 +1,6 @@
-# Arquitectura y Diseño
+# 3 Arquitectura y Diseño
 
-## Estilo arquitectónico
+## 3.1 Estilo arquitectónico
 
 El sistema **EntregaYa** utiliza una arquitectura basada en el patrón **MVC (Modelo–Vista–Controlador)** implementada mediante el framework **Spring Boot**.  
 Este estilo arquitectónico permite separar la lógica de negocio, la gestión de datos y la interfaz de usuario, facilitando la organización del código y el mantenimiento del sistema.
@@ -15,7 +15,7 @@ La aplicación sigue una arquitectura de capas típica en aplicaciones web empre
 
 ---
 
-## Justificación
+## 3.2 Justificación
 
 La arquitectura MVC fue seleccionada debido a que permite una clara separación de responsabilidades dentro del sistema. Esto facilita el mantenimiento, la escalabilidad y la colaboración entre los miembros del equipo de desarrollo.
 
@@ -27,14 +27,14 @@ Esta arquitectura también permite modificar o extender componentes del sistema 
 
 ---
 
-## Patrones de diseño utilizados
+##  3.3 Patrones de diseño utilizados
 
 Durante el desarrollo del sistema se utilizan varios patrones de diseño comunes en aplicaciones basadas en Spring Boot:
 
 **MVC (Model–View–Controller)**  
 Permite separar la lógica de negocio, la interfaz de usuario y la gestión de datos.
 
-## Separación de capas
+## 3.4 Separación de capas
 
 La estructura del proyecto refleja claramente la separación de responsabilidades entre las diferentes capas del sistema:
 
