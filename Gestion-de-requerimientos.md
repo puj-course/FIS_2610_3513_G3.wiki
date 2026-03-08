@@ -1,12 +1,7 @@
 # Gestión de Requerimientos
 ## 2.1 Casos de Uso / Historias de Usuario
 
-### Actores
-- **Estudiante:** Usuario principal de la plataforma que crea trabajos académicos, colabora con otros estudiantes y realiza seguimiento al progreso de las tareas.
-
----
-
-### HU-01 – Registro e inicio de sesión
+### 2.1.1 HU-01 – Registro e inicio de sesión
 
 **Descripción**  
 Como estudiante universitario quiero registrarme e iniciar sesión de manera sencilla para acceder a la plataforma sin necesidad de conocimientos técnicos previos.
@@ -19,7 +14,7 @@ Como estudiante universitario quiero registrarme e iniciar sesión de manera sen
 
 ---
 
-### HU-02 – Crear trabajo académico
+### 2.1.2 HU-02 – Crear trabajo académico
 
 **Descripción**  
 Como estudiante quiero crear un trabajo académico dentro de la plataforma para organizar mis entregas de manera estructurada.
@@ -32,7 +27,7 @@ Como estudiante quiero crear un trabajo académico dentro de la plataforma para 
 
 ---
 
-### HU-03 – Invitar compañeros a un trabajo grupal
+### 2.1.3 HU-03 – Invitar compañeros a un trabajo grupal
 
 **Descripción**  
 Como estudiante quiero invitar a mis compañeros a un trabajo grupal para colaborar en una misma entrega de forma sencilla.
@@ -45,7 +40,7 @@ Como estudiante quiero invitar a mis compañeros a un trabajo grupal para colabo
 
 ---
 
-### HU-04 – Visualizar progreso del trabajo
+### 2.1.4 HU-04 – Visualizar progreso del trabajo
 
 **Descripción**  
 Como estudiante quiero visualizar el progreso de mi trabajo para saber qué tareas están pendientes o finalizadas.
