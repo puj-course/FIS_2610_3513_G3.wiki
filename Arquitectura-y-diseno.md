@@ -23,7 +23,7 @@ Además, el uso de **Spring Boot** proporciona herramientas integradas para la g
 
 Esta arquitectura también permite modificar o extender componentes del sistema sin afectar significativamente a otras partes de la aplicación.
 
-<img width="2122" height="3060" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/a6b349f3-b4f7-44f1-824d-e316b09fd4fc" />
+
 
 ---
 
