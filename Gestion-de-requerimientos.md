@@ -7,8 +7,8 @@
 Como estudiante universitario quiero registrarme e iniciar sesión de manera sencilla para acceder a la plataforma sin necesidad de conocimientos técnicos previos.
 
 **Criterios de aceptación**
-- El estudiante puede crear una cuenta con su correo y contraseña.
-- El sistema valida que el correo no esté previamente registrado.
+- El estudiante puede crear una cuenta con su usuario y contraseña.
+- El sistema valida que el usuario no esté previamente registrado.
 - El estudiante puede iniciar sesión con sus credenciales.
 - Si las credenciales son incorrectas, el sistema muestra un mensaje de error.
 
