@@ -1,33 +1,81 @@
-# Componentes y Tecnologías
+# 4. Componentes y Tecnologías
+
 ## Frontend
+
 ### Tecnología utilizada
-Uso de html, javaScript y CSS.
+El frontend del sistema utiliza **HTML y CSS** para la construcción de la interfaz web.
 
 ### Responsabilidades
-Las mismas vistas traen en si su código html; para que el usuario pueda reconocer las funcionalidades de la página, funciones de javaScript; para hacer llamados a los controladores en enviar o recibir información y actualizar las vistas, y sus diseños en CSS; brindar armonía visual del html.
+Las vistas están definidas mediante plantillas HTML ubicadas en la carpeta `resources/templates`.  
+Cada vista incluye:
+
+- **HTML:** estructura de la página y componentes de la interfaz que permiten al usuario interactuar con la plataforma.
+- **CSS:** definición del diseño visual de la aplicación, proporcionando una interfaz clara y organizada para el usuario.
+
+Las principales vistas del sistema incluyen:
+
+- `login.html`
+- `register.html`
+- `dashboard.html`
+- carpeta `trabajos/`
+
+---
 
 ## Backend
+
+El backend está desarrollado utilizando **Java y Spring Boot**, siguiendo una arquitectura en capas basada en el patrón **MVC (Modelo–Vista–Controlador)**.
+
 ### Servicios
-Ofrece servicios al usuario sobre sus trabajos y tareas correspondientes.
+La capa de servicios implementa la lógica de negocio del sistema.  
+Estos servicios gestionan las operaciones relacionadas con los usuarios, los trabajos y las tareas.
+
+Entre los servicios principales se encuentran:
+
+- `CustomUserDetailsService`
+- `CustomTareaDetailsService`
+- `CustomTrabajoDetailsService`
 
 ### Controladores
-Existe un controlador por cada entidad para realizar servicios dependiendo de la información que necesite el usuario.
+Los controladores se encargan de manejar las peticiones HTTP provenientes del frontend y delegar las operaciones a la capa de servicios.
+
+El sistema cuenta con controladores para cada entidad principal:
+
+- `AuthController`
+- `TareaController`
+- `TrabajoController`
 
 ### Lógica de negocio
-EL usuario posee una lista de trabajos a realizar y cada trabajo posee, a su vez, una lista de tareas realizar antes de una fecha establecida.
+La lógica del sistema se basa en la organización del trabajo académico:
+
+- Un **usuario** puede tener múltiples **trabajos**.
+- Cada **trabajo** contiene una lista de **tareas**.
+- Las tareas deben completarse antes de una fecha determinada.
+- El sistema permite gestionar el progreso de los trabajos y sus tareas asociadas.
+
+---
 
 ## Base de Datos
-### Motor de BD
-PostgresSQL
+
+### Motor de Base de Datos
+El sistema utiliza **PostgreSQL** como sistema de gestión de base de datos relacional.
 
 ### Modelo de datos
-Entidad-Relacion
+El modelo de datos se basa en un **modelo Entidad–Relación**, donde se representan las entidades principales del sistema y sus relaciones.
 
 ### Relaciones
-<img width="746" height="381" alt="Diagrama_DB_EntregaYa" src="https://github.com/user-attachments/assets/75ab6393-4ea0-4857-8963-c9ce901b3545" />
+
+![Diagrama de base de datos EntregaYa](https://github.com/user-attachments/assets/75ab6393-4ea0-4857-8963-c9ce901b3545)
+
+---
 
 ## Automatización
 ### GitHub Actions
 ### SonarQube
+
 ### Docker
-Dockerizar base de datos y pgAdmin
+Se utiliza **Docker** para contenerizar los servicios del sistema, facilitando la ejecución del entorno de desarrollo.
+
+En particular se dockerizan:
+
+- **PostgreSQL** (base de datos)
+- **pgAdmin** (herramienta de administración de la base de datos)
