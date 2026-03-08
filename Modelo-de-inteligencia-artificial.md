@@ -1,21 +1,21 @@
 # Modelo de Inteligencia Artificial
 
-## Fuente de datos
+## 6.1 Fuente de datos
 
 ### Origen
 ### Descripción del dataset
 
-## Librerias y modelos
+## 6.2 Librerias y modelos
 
 ### Algoritmos utilizados
 ### Justificación
 
-## Análisis Exploratorio de Datos (EDA)
+## 6.3 Análisis Exploratorio de Datos (EDA)
 
 ### Variables
 ### Hallazgos
 
-## Métricas del Modelo
+## 6.4 Métricas del Modelo
 
 ### AUC-ROC
 ### RMSE
