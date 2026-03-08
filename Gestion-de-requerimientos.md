@@ -1,4 +1,4 @@
-# Gestión de Requerimientos
+# 2 Gestión de Requerimientos
 ## 2.1 Casos de Uso / Historias de Usuario
 
 ### 2.1.1 HU-01 – Registro e inicio de sesión
@@ -51,7 +51,7 @@ Como estudiante quiero visualizar el progreso de mi trabajo para saber qué tare
 - El sistema muestra el progreso general del trabajo.
 - El estudiante puede identificar fácilmente el estado de cada tarea.
 
-### Actores
+### 2.2 Actores
 - **Estudiante:** Usuario principal de la plataforma que crea trabajos académicos, colabora con otros estudiantes y realiza seguimiento al progreso de las tareas.
 
 ---
