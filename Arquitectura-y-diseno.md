@@ -27,7 +27,7 @@ Esta arquitectura también permite modificar o extender componentes del sistema 
 
 ---
 
-##  3.3 Patrones de diseño utilizados
+## 3.3 Patrones de diseño utilizados
 
 Durante el desarrollo del sistema se utilizan varios patrones de diseño comunes en aplicaciones basadas en Spring Boot:
 
