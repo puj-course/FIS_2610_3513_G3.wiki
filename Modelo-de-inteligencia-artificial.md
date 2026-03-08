@@ -1,4 +1,4 @@
-# Modelo de Inteligencia Artificial
+# 6 Modelo de Inteligencia Artificial
 
 ## 6.1 Fuente de datos
 
