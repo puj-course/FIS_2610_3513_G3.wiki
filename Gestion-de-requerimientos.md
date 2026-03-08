@@ -51,7 +51,7 @@ Como estudiante quiero visualizar el progreso de mi trabajo para saber qué tare
 - El sistema muestra el progreso general del trabajo.
 - El estudiante puede identificar fácilmente el estado de cada tarea.
 
-### 2.2 Actores
+## 2.2 Actores
 - **Estudiante:** Usuario principal de la plataforma que crea trabajos académicos, colabora con otros estudiantes y realiza seguimiento al progreso de las tareas.
 
 ---
