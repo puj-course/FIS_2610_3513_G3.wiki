@@ -1,4 +1,4 @@
-# Bienvenidos a la Wiki de EntregaYa 👋
+# Bienvenidos a la Wiki de EntregaYa
 
 Esta Wiki contiene la documentación del proyecto **EntregaYa**, una plataforma desarrollada para mejorar la organización y el seguimiento del trabajo colaborativo en entornos académicos.
 
