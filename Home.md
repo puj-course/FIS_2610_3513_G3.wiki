@@ -1,3 +1,12 @@
+# Bienvenidos a la Wiki de EntregaYa 👋
+
+Esta Wiki contiene la documentación del proyecto **EntregaYa**, una plataforma desarrollada para mejorar la organización y el seguimiento del trabajo colaborativo en entornos académicos.
+
+Aquí podrás encontrar información sobre el objetivo del sistema, los requerimientos, la arquitectura, las tecnologías utilizadas y los procesos de desarrollo del proyecto.
+
+Utiliza el índice a continuación para navegar por las diferentes secciones de la documentación.
+
+
 # Índice
 
 - [Visión General del Proyecto](Vision-General-del-Proyecto)
