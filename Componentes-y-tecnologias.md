@@ -1,6 +1,6 @@
 # 4. Componentes y Tecnologías
 
-## Frontend
+## 4.1 Frontend
 
 ### Tecnología utilizada
 El frontend del sistema utiliza **HTML y CSS** para la construcción de la interfaz web.
@@ -21,7 +21,7 @@ Las principales vistas del sistema incluyen:
 
 ---
 
-## Backend
+## 4.2 Backend
 
 El backend está desarrollado utilizando **Java y Spring Boot**, siguiendo una arquitectura en capas basada en el patrón **MVC (Modelo–Vista–Controlador)**.
 
@@ -54,7 +54,7 @@ La lógica del sistema se basa en la organización del trabajo académico:
 
 ---
 
-## Base de Datos
+## 4.3 Base de Datos
 
 ### Motor de Base de Datos
 El sistema utiliza **PostgreSQL** como sistema de gestión de base de datos relacional.
@@ -68,7 +68,7 @@ El modelo de datos se basa en un **modelo Entidad–Relación**, donde se repres
 
 ---
 
-## Automatización
+## 4.4 Automatización
 ### GitHub Actions
 ### SonarQube
 
