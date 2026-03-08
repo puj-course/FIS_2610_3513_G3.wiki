@@ -1,4 +1,4 @@
-# 1. Visión General del Proyecto
+# Visión General del Proyecto
 
 ## Objetivo del sistema
 
