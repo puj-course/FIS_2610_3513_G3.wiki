@@ -7,4 +7,3 @@
 
 ## 5.3 Diagrama de componentes
 ## 5.4 Diagrama de despliegue
-## 5.5 Diagramas de comunicación (EBC)
