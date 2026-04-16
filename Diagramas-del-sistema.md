@@ -1,6 +1,7 @@
 # 5 Diagramas del Sistema
 ## 5.1 Diagrama de clases
-<img width="5096" height="7681" alt="Diagrama_de_Clases_Sprint_09" src="https://github.com/user-attachments/assets/3e2647f3-4c55-4096-8db7-f021c623c8d9" />
+<img width="1920" height="1280" alt="Diagrama_de_Clases_Sprint_09" src="https://github.com/user-attachments/assets/3e2647f3-4c55-4096-8db7-f021c623c8d9" />
+
 ### Diagramas de Clase — Patrones GoF
 
 - ### Strategy 
@@ -13,12 +14,10 @@
 ![Builder](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagramas_de_Clase/Gof_Creador/HU_21_22_Builder.png)
 
 - ### Prototype 
-![Prototype]
 <img width="429" height="825" alt="Trabajo_Prototype" src="https://github.com/user-attachments/assets/d90e9586-273e-490f-820c-a17ad621f14f" />
 <img width="420" height="1054" alt="Tarea_Prototype" src="https://github.com/user-attachments/assets/34d23e61-4b01-49a7-b0dc-5dd7d686f96a" />
 
 - ### Decorator 
-![Decorator]
 <img width="1286" height="1645" alt="Decorator_Tarea" src="https://github.com/user-attachments/assets/a1fbde67-73dc-470d-a47d-b82ffcd56a84" />
 
 ## 5.2 Diagrama de base de datos
