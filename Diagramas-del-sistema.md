@@ -18,6 +18,10 @@
 <img width="429" height="825" alt="Trabajo_Prototype" src="https://github.com/user-attachments/assets/d90e9586-273e-490f-820c-a17ad621f14f" />
 <img width="420" height="1054" alt="Tarea_Prototype" src="https://github.com/user-attachments/assets/34d23e61-4b01-49a7-b0dc-5dd7d686f96a" />
 
+- ### Decorator 
+![Decorator]
+<img width="1286" height="1645" alt="Decorator_Tarea" src="https://github.com/user-attachments/assets/a1fbde67-73dc-470d-a47d-b82ffcd56a84" />
+
 ## 5.2 Diagrama de base de datos
 ![Diagrama BD](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/DiagramaDBEntregaYaSprint10.png)
 
