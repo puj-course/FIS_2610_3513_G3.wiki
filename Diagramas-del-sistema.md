@@ -4,13 +4,13 @@
 
 ## Diagramas de Clase — Patrones GoF
 
-### Strategy 
+- ### Strategy 
 ![Strategy](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagramas_de_Clase/GoF_Comportamiento/HU_20_Strategy.png)
 
-### Facade 
+- ### Facade 
 ![Facade](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagramas_de_Clase/GoF_Estructural/HU_23_24_Facade.png)
 
-### Builder 
+- ### Builder 
 ![Builder](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagramas_de_Clase/Gof_Creador/HU_21_22_Builder.png)
 
 ## 5.2 Diagrama de base de datos
