@@ -1,6 +1,6 @@
 # 5 Diagramas del Sistema
 ## 5.1 Diagrama de clases
-<img width="5504" height="6757" alt="Diagrama_de_clases_Sprint_09" src="https://github.com/user-attachments/assets/921829bc-8d18-4d4d-935a-7c8770952791" />
+<img width="1920" height="780" alt="Diagrama_de_clases_Sprint_09" src="https://github.com/user-attachments/assets/921829bc-8d18-4d4d-935a-7c8770952791" />
 
 ### Diagramas de Clase — Patrones GoF
 
