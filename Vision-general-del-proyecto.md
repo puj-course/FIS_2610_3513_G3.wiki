@@ -1,6 +1,6 @@
-# Visión General del Proyecto
+# 1. Visión General del Proyecto
 
-## Objetivo del sistema
+## 1.1 Objetivo del sistema
 
 El objetivo de **EntregaYa**, desarrollada por la startup **Scholar.ly**, es facilitar la organización y gestión del trabajo colaborativo en entornos académicos mediante una plataforma web simple e intuitiva. El sistema busca permitir que los estudiantes puedan dividir tareas, asignar responsabilidades, establecer fechas de entrega y visualizar el progreso del trabajo en equipo de manera clara.
 
@@ -8,7 +8,7 @@ De esta forma, la aplicación contribuye a mejorar la coordinación entre los in
 
 ---
 
-## Alcance
+## 1.2 Alcance
 
 **EntregaYa** es una aplicación web orientada principalmente al entorno educativo universitario y académico. La plataforma permitirá:
 
@@ -25,7 +25,7 @@ El sistema está diseñado para apoyar el trabajo colaborativo entre estudiantes
 
 ---
 
-## Problema que se busca resolver
+## 1.3 Problema que se busca resolver
 
 El trabajo colaborativo suele presentar dificultades relacionadas con la falta de organización, la distribución poco clara de responsabilidades y la ausencia de mecanismos efectivos de seguimiento. Estas situaciones generan confusión entre los miembros del equipo, retrasos en las entregas y, en algunos casos, conflictos dentro del grupo.
 
@@ -35,7 +35,7 @@ Como resultado, los equipos de trabajo terminan utilizando herramientas informal
 
 ---
 
-## Stakeholders
+## 1.4 Stakeholders
 Los principales stakeholders del proyecto **EntregaYa**:
 
 - Luis Esteban Chaustre
