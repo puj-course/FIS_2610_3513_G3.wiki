@@ -2,7 +2,7 @@
 ## 5.1 Diagrama de clases
 <img src="https://github.com/user-attachments/assets/95f7d768-2f18-4f95-a082-196cd473790a" width="1280" height="920" >
 
-## Diagramas de Clase — Patrones GoF
+### Diagramas de Clase — Patrones GoF
 
 - ### Strategy 
 ![Strategy](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagramas_de_Clase/GoF_Comportamiento/HU_20_Strategy.png)
