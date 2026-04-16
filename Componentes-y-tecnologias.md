@@ -64,7 +64,8 @@ El modelo de datos se basa en un **modelo Entidad–Relación**, donde se repres
 
 ### Relaciones
 
-![Diagrama de base de datos EntregaYa](https://github.com/user-attachments/assets/75ab6393-4ea0-4857-8963-c9ce901b3545)
+![Diagrama BD](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/DiagramaDBEntregaYaSprint10.png)
+
 
 ---
 
