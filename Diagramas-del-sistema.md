@@ -7,3 +7,6 @@
 
 ## 5.3 Diagrama de componentes
 ## 5.4 Diagrama de despliegue
+## Diagrama de Despliegue
+
+![Diagrama de Despliegue](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagrama%20de%20despliegue/Diagrama%20de%20despliegue.svg)
