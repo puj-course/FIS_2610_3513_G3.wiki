@@ -17,6 +17,10 @@
 ![Diagrama BD](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/DiagramaDBEntregaYaSprint10.png)
 
 ## 5.3 Diagrama de componentes
+
+![Diagrama de componentes](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/architecture/EntregaYa_componentes.png)
+
+
 ## 5.4 Diagrama de despliegue
 ![Diagrama de Despliegue](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagrama%20de%20despliegue/Diagrama%20de%20despliegue.svg)
 
