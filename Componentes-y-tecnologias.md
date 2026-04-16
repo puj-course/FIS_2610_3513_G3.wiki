@@ -70,6 +70,202 @@ El modelo de datos se basa en un **modelo Entidad–Relación**, donde se repres
 
 ## 4.4 Automatización
 ### GitHub Actions
+En el proyecto se implementaron múltiples workflows utilizando GitHub Actions, con el objetivo de automatizar procesos clave tanto del ciclo de desarrollo como de la gestión del proyecto.
+
+---
+
+### 1. Pipeline de Despliegue Continuo(CD)
+
+#### ¿Qué hace?
+
+Este pipeline se encarga de:
+
+- Compilar el proyecto desarrollado en Spring Boot  
+- Generar el archivo ejecutable `.jar`  
+- Crear automáticamente una release en GitHub  
+- Adjuntar el artefacto generado  
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+Se activa automáticamente cuando ocurre un:
+
+- `push` a la rama `main`  
+- `push` a la rama `develop`  
+
+---
+
+#### Dependencias necesarias
+
+- Sistema operativo: `ubuntu-22.04`  
+- Java 17 (Temurin)  
+- Maven
+
+---
+
+#### Proceso de construcción
+
+El pipeline realiza los siguientes pasos:
+
+1. Descarga el código del repositorio  
+2. Configura el entorno con Java 17  
+3. Ejecuta la compilación del proyecto:
+
+```
+mvn clean package -DskipTests
+```
+
+4. Verifica la existencia del archivo `.jar` generado  
+5. Obtiene dinámicamente la versión del proyecto  
+6. Genera una release automática con el artefacto  
+
+---
+
+#### ¿Qué problema resuelve?
+
+Permite automatizar la generación de artefactos del proyecto sin intervención manual, asegurando que cada cambio relevante genere una versión ejecutable.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Automatización del build  
+- Generación automática de versiones  
+- Trazabilidad de cambios mediante releases  
+- Reducción de errores manuales  
+
+---
+
+### 2. Pipeline de Integración continua (CI) - Auto-Merge hacia develop
+
+#### ¿Qué hace?
+
+Este workflow habilita el merge automático de pull requests hacia la rama `develop`, siempre que se cumplan las condiciones establecidas.
+
+El proceso utiliza el comando:
+```
+gh pr merge --auto
+```
+lo que delega en GitHub la decisión final del merge.
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+Se activa cuando ocurre un evento sobre un pull request hacia `develop`:
+
+- Creación (`opened`)  
+- Actualización (`synchronize`)  
+- Reapertura (`reopened`)  
+- Asignación de label (`labeled`)  
+
+---
+
+#### Condiciones para el merge
+
+El merge automático solo se habilita si:
+
+- El pull request contiene el label `automerge`  
+- No existen conflictos  
+- Los checks de CI se ejecutan correctamente  
+
+---
+
+#### ¿Qué problema resuelve?
+
+Evita la necesidad de realizar merges manuales desde ramas personales hacia `develop`, reduciendo errores humanos y mejorando la eficiencia del equipo.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Integración continua automatizada   
+- Validación automática de conflictos  
+- Dependencia de checks de calidad (CI)  
+- Flujo de trabajo más ágil  
+
+---
+
+### 3. Validación de Historias de Usuario (Automatización del proyecto kamban)
+
+#### ¿Qué hace?
+
+Este workflow valida automáticamente que los issues etiquetados como `user-story` cumplan con una estructura mínima definida.
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+Se activa cuando un issue es:
+
+- Creado (`opened`)  
+- Editado (`edited`)  
+
+---
+
+#### Validaciones realizadas
+
+- Presencia de la estructura:
+  - “Como”  
+  - “quiero”  
+  - “para”  
+- Inclusión de la sección INVEST  
+- Inclusión de criterios de aceptación  
+- Inclusión de Definition of Done  
+- Longitud mínima del contenido  
+
+---
+
+#### ¿Qué problema resuelve?
+
+Evita la creación de historias de usuario incompletas o mal estructuradas.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Mejora la calidad de los requisitos  
+- Estandariza la documentación  
+- Facilita la comprensión del equipo  
+
+---
+
+### 4. Cambio de estado de issues (Automatización del proyecto kamban)
+
+Además de los workflows de Actions, se implementó una automatización en el tablero de proyecto.
+
+---
+
+#### ¿Qué hace?
+
+Automáticamente actualiza el estado de los issues en el tablero Kanban.
+
+---
+
+#### Comportamiento implementado
+
+- Cuando un issue es cerrado  
+- Su estado cambia automáticamente a:
+
+```
+Done
+```
+
+---
+
+#### ¿Qué problema resuelve?
+
+Evita la actualización manual del estado de los issues en el tablero.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Mantiene el tablero actualizado en tiempo real  
+- Reduce trabajo manual  
+- Mejora la visibilidad del progreso del proyecto  
+
 ### SonarQube
 
 ### Docker
