@@ -20,4 +20,4 @@
 ## 5.4 Diagrama de despliegue
 ![Diagrama de Despliegue](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/develop/docs/diagramas/Diagrama%20de%20despliegue/Diagrama%20de%20despliegue.svg)
 ## 5.5 Diagramas de comunicación (EBC)
-[DiagramaAnalisisEBC](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/blob/develop/docs/diagramas/DiagramasEBC/DiagramaAnalisisEBC.jpg)
+![DiagramaAnalisisEBC](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G3/blob/develop/docs/diagramas/DiagramasEBC/DiagramaAnalisisEBC.jpg)
