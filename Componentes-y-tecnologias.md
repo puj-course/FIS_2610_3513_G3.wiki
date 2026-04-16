@@ -267,6 +267,82 @@ Evita la actualización manual del estado de los issues en el tablero.
 - Reduce trabajo manual  
 - Mejora la visibilidad del progreso del proyecto  
 
+---
+
+### 5. Generación automática de reporte de sprint (Automatización del proyecto Kanban)
+
+#### ¿Qué hace?
+
+Este workflow genera automáticamente un reporte en formato Markdown con el estado del sprint actual, incluyendo:
+
+- Issues completados y pendientes  
+- Historias de usuario (identificadas por prefijo HU-)  
+- Métricas por usuario asignado  
+- Porcentaje de cumplimiento del sprint  
+
+El reporte se guarda en el repositorio dentro de la carpeta:
+```
+docs/reporte/
+```
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+Se ejecuta automáticamente:
+
+- Cada sábado a las 12:00 PM (hora Colombia)  
+
+También puede ejecutarse manualmente mediante:
+
+- `workflow_dispatch`  
+
+---
+
+#### ¿Cómo funciona?
+
+El pipeline realiza los siguientes pasos:
+
+1. Consulta el Project Kanban mediante la API GraphQL de GitHub  
+2. Obtiene todos los issues y sus campos (incluyendo el campo Sprint de tipo Iteration)  
+3. Detecta automáticamente el sprint activo según fechas  
+4. Filtra los issues pertenecientes a ese sprint  
+5. Clasifica los issues en:
+   - Completados (closed)  
+   - Pendientes (open)  
+6. Identifica historias de usuario mediante el prefijo HU-  
+7. Calcula métricas por usuario  
+8. Genera un archivo `.md` con el reporte  
+9. Realiza commit automático del archivo en el repositorio  
+
+---
+
+#### Dependencias necesarias
+
+- GitHub CLI (`gh`)  
+- Node.js (ejecución de script interno)  
+- Personal Access Token (PAT) con permisos:
+  - `repo`  
+  - `read:org`  
+  - `project`  
+
+---
+
+#### ¿Qué problema resuelve?
+
+Permite obtener una visión clara del estado del sprint sin necesidad de revisar manualmente el tablero Kanban, centralizando la información en un reporte automático.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Automatización del seguimiento del sprint  
+- Mejora en la visibilidad del progreso del equipo  
+- Generación de evidencia para entregas académicas  
+- Reducción del análisis manual del tablero  
+- Integración directa con el flujo de trabajo del proyecto  
+
+---
 ### SonarQube
 
 ### Docker
