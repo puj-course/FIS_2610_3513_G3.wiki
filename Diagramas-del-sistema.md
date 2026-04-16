@@ -7,3 +7,5 @@
 
 ## 5.3 Diagrama de componentes
 ## 5.4 Diagrama de despliegue
+
+<img width="3008" height="1886" alt="EntregaYa_Deployment (1)" src="https://github.com/user-attachments/assets/ddcf44eb-da63-4fb9-b9f6-a336041dcd3a" />
