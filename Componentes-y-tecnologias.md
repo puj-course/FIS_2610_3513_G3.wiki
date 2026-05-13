@@ -523,26 +523,26 @@ Permite obtener una visión clara del estado del sprint sin necesidad de revisar
 
 ---
 
-### 7. Generación automática de reporte de metodología ágil
+### 7. Generación automática de reporte general de metodología ágil
 
 #### ¿Qué hace?
 
-Este workflow genera automáticamente un reporte completo en formato Markdown con métricas ágiles del proyecto obtenidas directamente desde GitHub Projects y el repositorio.
+Este workflow genera automáticamente un reporte general en formato Markdown con métricas ágiles y estadísticas del repositorio obtenidas directamente desde GitHub Projects y la API de GitHub.
 
 El reporte incluye:
 
-- Información de sprints e iteraciones
-- Historias de usuario
-- Métricas de commits
-- Participación de integrantes
-- Métricas de Pull Requests
-- Estructura de ramas
-- Resumen ejecutivo del proyecto
+- Métricas generales de issues
+- Historias de usuario detectadas automáticamente
+- Pull Requests del proyecto
+- Participación por commits
+- Participación por issues
+- Milestones del proyecto
+- Estructura de ramas del repositorio
 
 El archivo generado se almacena automáticamente en:
 
 ```text
-docs/reporte/reporte-metodologia-agil.md
+docs/reporte/reporte-general-metodologia.md
 ```
 
 ---
@@ -561,16 +561,17 @@ El pipeline realiza los siguientes pasos:
 
 1. Clona el repositorio  
 2. Consulta GitHub Projects mediante GraphQL API  
-3. Obtiene issues, iteraciones y asignaciones  
-4. Consulta ramas del repositorio  
+3. Obtiene todos los issues y asignaciones del proyecto  
+4. Consulta milestones del repositorio  
 5. Consulta Pull Requests mediante GitHub API  
-6. Agrupa automáticamente issues por sprint  
-7. Calcula métricas de commits por sprint  
-8. Detecta historias de usuario mediante el prefijo `HU-`  
-9. Calcula métricas por integrante  
-10. Analiza la estructura de ramas del proyecto  
-11. Genera automáticamente un reporte Markdown  
-12. Realiza commit automático del reporte generado  
+6. Consulta ramas del repositorio  
+7. Obtiene métricas reales de commits usando GitHub Contributors API  
+8. Detecta automáticamente historias de usuario usando patrones como `HU-`, `Historia de Usuario`, `R1`, `R2` y `NF`  
+9. Filtra issues técnicos o diagramas que no corresponden a historias reales  
+10. Calcula métricas de participación por integrante  
+11. Analiza la estructura de ramas del proyecto  
+12. Genera automáticamente un reporte Markdown  
+13. Realiza commit automático del reporte generado  
 
 ---
 
@@ -578,16 +579,18 @@ El pipeline realiza los siguientes pasos:
 
 El reporte incluye:
 
-- Total de sprints
-- Cumplimiento por sprint
-- HU abiertas y cerradas
-- Commits por sprint
-- Participación por integrante
+- Total de issues del proyecto
+- Issues abiertos y cerrados
+- Historias de usuario abiertas y cerradas
+- Listado completo de historias detectadas
 - Pull Requests mergeados
+- Participación por commits
+- Participación por issues
+- Milestones del proyecto
 - Ramas principales
-- Ramas feature
+- Feature branches
 - Ramas personales
-- Resumen general del proyecto
+- Resumen general del repositorio
 
 ---
 
@@ -608,20 +611,22 @@ Permisos requeridos:
 
 #### ¿Qué problema resuelve?
 
-Permite centralizar automáticamente información del avance del proyecto y generar evidencia objetiva del trabajo realizado durante el desarrollo ágil.
+Permite generar automáticamente evidencia objetiva del trabajo realizado durante el proyecto, centralizando métricas ágiles, actividad del equipo y estadísticas reales del repositorio sin necesidad de realizar análisis manuales.
 
 ---
 
 #### ¿Qué beneficios aporta?
 
 - Automatización de métricas ágiles
-- Seguimiento automático del proyecto
 - Generación automática de documentación
-- Visibilidad del desempeño del equipo
+- Seguimiento del avance del proyecto
 - Evidencia automática para entregas académicas
-- Reducción de trabajo manual de análisis
+- Métricas reales del trabajo colaborativo
+- Visualización centralizada del estado del repositorio
+- Reducción del trabajo manual de análisis
 
 ---
+
 ### SonarQube
 
 ### Docker
