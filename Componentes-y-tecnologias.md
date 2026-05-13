@@ -75,70 +75,248 @@ En el proyecto se implementaron múltiples workflows utilizando GitHub Actions, 
 
 ---
 
-### 1. Pipeline de Despliegue Continuo(CD)
+### 1. Pipeline de Despliegue Continuo (CD)
 
 #### ¿Qué hace?
 
-Este pipeline se encarga de:
+Este pipeline automatiza completamente el proceso de despliegue y publicación del proyecto.
 
+Las tareas realizadas son:
+
+- Verificar que el pipeline de CI haya finalizado exitosamente antes de desplegar  
 - Compilar el proyecto desarrollado en Spring Boot  
+- Ejecutar pruebas y validaciones  
 - Generar el archivo ejecutable `.jar`  
+- Construir y publicar una imagen Docker automáticamente en DockerHub  
 - Crear automáticamente una release en GitHub  
-- Adjuntar el artefacto generado  
+- Adjuntar el artefacto `.jar` generado  
+- Generar tags automáticos con versión y commit  
+- Enviar notificaciones automáticas a Telegram sobre éxito o fallo del despliegue  
 
 ---
 
 #### ¿Cuándo se ejecuta?
 
-Se activa automáticamente cuando ocurre un:
+Se activa cuando ocurre:
 
-- `push` a la rama `main`  
-- `push` a la rama `develop`  
+- `push` a la rama `main`
+- Ejecución manual mediante `workflow_dispatch`
+- Finalización exitosa del workflow:
+```yaml
+CI - Pruebas y Cobertura
+```
 
 ---
 
 #### Dependencias necesarias
 
-- Sistema operativo: `ubuntu-22.04`  
-- Java 17 (Temurin)  
+- Sistema operativo: `ubuntu-22.04`
+- Java 17 (Temurin)
 - Maven
+- Docker
+- DockerHub
+- GitHub CLI
+- Telegram Bot API
 
 ---
 
-#### Proceso de construcción
+#### Proceso de construcción y despliegue
 
 El pipeline realiza los siguientes pasos:
 
-1. Descarga el código del repositorio  
-2. Configura el entorno con Java 17  
-3. Ejecuta la compilación del proyecto:
+1. Verifica que el workflow de CI haya sido exitoso  
+2. Descarga el código del repositorio  
+3. Configura Java 17 y Maven  
+4. Calcula dinámicamente la versión del proyecto y genera un tag automático  
+5. Compila y ejecuta pruebas:
 
-```
-mvn clean package -DskipTests
+```bash
+mvn clean verify
 ```
 
-4. Verifica la existencia del archivo `.jar` generado  
-5. Obtiene dinámicamente la versión del proyecto  
-6. Genera una release automática con el artefacto  
+6. Genera el archivo `.jar`  
+7. Publica el `.jar` como artefacto temporal del workflow  
+8. Construye una imagen Docker multi-arquitectura (`amd64` y `arm64`)  
+9. Publica automáticamente la imagen en DockerHub  
+10. Crea automáticamente una GitHub Release  
+11. Adjunta el `.jar` generado a la release  
+12. Envía notificaciones automáticas a Telegram en caso de éxito o fallo  
 
 ---
 
 #### ¿Qué problema resuelve?
 
-Permite automatizar la generación de artefactos del proyecto sin intervención manual, asegurando que cada cambio relevante genere una versión ejecutable.
+Permite automatizar completamente el proceso de construcción, empaquetado y despliegue del sistema, evitando tareas manuales repetitivas y reduciendo errores humanos.
 
 ---
 
 #### ¿Qué beneficios aporta?
 
-- Automatización del build  
-- Generación automática de versiones  
-- Trazabilidad de cambios mediante releases  
+- Automatización total del despliegue  
+- Publicación automática de imágenes Docker  
+- Integración con control de calidad mediante CI  
+- Generación automática de releases y versionamiento  
 - Reducción de errores manuales  
+- Mayor trazabilidad de cambios y despliegues  
+- Notificaciones automáticas del estado del pipeline  
 
 ---
 
-### 2. Pipeline de Integración continua (CI) - Auto-Merge hacia develop
+### 2. Pipeline de Integración Continua (CI) - Pruebas y Cobertura
+
+#### ¿Qué hace?
+
+Este pipeline implementa un proceso completo de integración continua para validar la calidad del software antes de permitir despliegues.
+
+El workflow realiza:
+
+- Compilación automática del proyecto  
+- Ejecución de pruebas unitarias  
+- Validación de tiempos de respuesta (HU-50)  
+- Generación de reportes HTML de pruebas  
+- Medición de cobertura de código mediante JaCoCo  
+- Análisis estático con Checkstyle  
+- Análisis de calidad con SonarCloud  
+- Validación automática del Quality Gate  
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+Se activa automáticamente cuando ocurre:
+
+- `push` a `main`
+- `push` a `develop`
+- `pull_request` hacia `main`
+- `pull_request` hacia `develop`
+
+También puede ejecutarse manualmente mediante:
+
+- `workflow_dispatch`
+
+---
+
+#### Arquitectura del pipeline
+
+El pipeline está dividido en cinco etapas principales:
+
+| Stage | Función |
+|---|---|
+| Stage 1 | Compilación |
+| Stage 2 | Pruebas Unitarias |
+| Stage 3 | Cobertura con JaCoCo |
+| Stage 4 | Análisis Estático con Checkstyle |
+| Stage 5 | Quality Gate con SonarCloud |
+
+---
+
+#### Proceso ejecutado
+
+##### Stage 1 - Compilación
+
+- Descarga el repositorio
+- Configura Java 17
+- Compila el proyecto utilizando Maven
+
+Comando utilizado:
+
+```bash
+mvn compile
+```
+
+---
+
+##### Stage 2 - Pruebas Unitarias
+
+- Genera automáticamente configuración de pruebas con H2
+- Ejecuta pruebas unitarias
+- Ejecuta validaciones de latencia asociadas a la HU-50
+- Genera reportes HTML del plan de pruebas
+- Publica artefactos de resultados
+
+Comando utilizado:
+
+```bash
+mvn test
+```
+
+---
+
+##### Stage 3 - Cobertura de Código
+
+- Ejecuta pruebas instrumentadas con JaCoCo
+- Calcula cobertura de código
+- Verifica umbral mínimo de cobertura
+- Publica reporte HTML de cobertura
+
+Comando utilizado:
+
+```bash
+mvn verify
+mvn jacoco:check
+```
+
+---
+
+##### Stage 4 - Análisis Estático
+
+- Ejecuta análisis estático usando Checkstyle
+- Detecta problemas de estilo y convenciones de código
+- Publica reporte XML generado
+
+Comando utilizado:
+
+```bash
+mvn checkstyle:check
+```
+
+---
+
+##### Stage 5 - SonarCloud Quality Gate
+
+- Ejecuta análisis completo de SonarCloud
+- Evalúa métricas de calidad
+- Consulta automáticamente el estado del Quality Gate
+- Bloquea el pipeline si el Quality Gate falla
+
+Comando utilizado:
+
+```bash
+mvn verify sonar:sonar
+```
+
+---
+
+#### Dependencias necesarias
+
+- Sistema operativo: `ubuntu-latest`
+- Java 17 (Temurin)
+- Maven
+- SonarCloud
+- JaCoCo
+- Checkstyle
+- Base de datos H2
+
+---
+
+#### ¿Qué problema resuelve?
+
+Permite detectar errores, problemas de calidad y fallos de integración antes de desplegar el sistema.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Automatización de validaciones técnicas  
+- Mejora continua de la calidad del software  
+- Prevención de despliegues defectuosos  
+- Validación automática de cobertura y calidad  
+- Detección temprana de errores  
+- Integración continua real del proyecto  
+
+---
+
+### 3. Pipeline de Integración continua (CI) - Auto-Merge hacia develop
 
 #### ¿Qué hace?
 
@@ -188,7 +366,7 @@ Evita la necesidad de realizar merges manuales desde ramas personales hacia `dev
 
 ---
 
-### 3. Validación de Historias de Usuario (Automatización del proyecto kamban)
+### 4. Validación de Historias de Usuario (Automatización del proyecto kamban)
 
 #### ¿Qué hace?
 
@@ -232,7 +410,7 @@ Evita la creación de historias de usuario incompletas o mal estructuradas.
 
 ---
 
-### 4. Cambio de estado de issues (Automatización del proyecto kamban)
+### 5. Cambio de estado de issues (Automatización del proyecto kamban)
 
 Además de los workflows de Actions, se implementó una automatización en el tablero de proyecto.
 
@@ -269,7 +447,7 @@ Evita la actualización manual del estado de los issues en el tablero.
 
 ---
 
-### 5. Generación automática de reporte de sprint (Automatización del proyecto Kanban)
+### 6. Generación automática de reporte de sprint (Automatización del proyecto Kanban)
 
 #### ¿Qué hace?
 
@@ -298,6 +476,7 @@ También puede ejecutarse manualmente mediante:
 - `workflow_dispatch`  
 
 ---
+
 
 #### ¿Cómo funciona?
 
@@ -343,12 +522,116 @@ Permite obtener una visión clara del estado del sprint sin necesidad de revisar
 - Integración directa con el flujo de trabajo del proyecto  
 
 ---
+
+### 7. Generación automática de reporte de metodología ágil
+
+#### ¿Qué hace?
+
+Este workflow genera automáticamente un reporte completo en formato Markdown con métricas ágiles del proyecto obtenidas directamente desde GitHub Projects y el repositorio.
+
+El reporte incluye:
+
+- Información de sprints e iteraciones
+- Historias de usuario
+- Métricas de commits
+- Participación de integrantes
+- Métricas de Pull Requests
+- Estructura de ramas
+- Resumen ejecutivo del proyecto
+
+El archivo generado se almacena automáticamente en:
+
+```text
+docs/reporte/reporte-metodologia-agil.md
+```
+
+---
+
+#### ¿Cuándo se ejecuta?
+
+El workflow puede ejecutarse manualmente mediante:
+
+- `workflow_dispatch`
+
+---
+
+#### ¿Cómo funciona?
+
+El pipeline realiza los siguientes pasos:
+
+1. Clona el repositorio  
+2. Consulta GitHub Projects mediante GraphQL API  
+3. Obtiene issues, iteraciones y asignaciones  
+4. Consulta ramas del repositorio  
+5. Consulta Pull Requests mediante GitHub API  
+6. Agrupa automáticamente issues por sprint  
+7. Calcula métricas de commits por sprint  
+8. Detecta historias de usuario mediante el prefijo `HU-`  
+9. Calcula métricas por integrante  
+10. Analiza la estructura de ramas del proyecto  
+11. Genera automáticamente un reporte Markdown  
+12. Realiza commit automático del reporte generado  
+
+---
+
+#### Métricas generadas
+
+El reporte incluye:
+
+- Total de sprints
+- Cumplimiento por sprint
+- HU abiertas y cerradas
+- Commits por sprint
+- Participación por integrante
+- Pull Requests mergeados
+- Ramas principales
+- Ramas feature
+- Ramas personales
+- Resumen general del proyecto
+
+---
+
+#### Dependencias necesarias
+
+- GitHub CLI (`gh`)
+- Node.js
+- GitHub GraphQL API
+- Personal Access Token (PAT)
+
+Permisos requeridos:
+
+- `repo`
+- `read:org`
+- `project`
+
+---
+
+#### ¿Qué problema resuelve?
+
+Permite centralizar automáticamente información del avance del proyecto y generar evidencia objetiva del trabajo realizado durante el desarrollo ágil.
+
+---
+
+#### ¿Qué beneficios aporta?
+
+- Automatización de métricas ágiles
+- Seguimiento automático del proyecto
+- Generación automática de documentación
+- Visibilidad del desempeño del equipo
+- Evidencia automática para entregas académicas
+- Reducción de trabajo manual de análisis
+
+---
 ### SonarQube
 
 ### Docker
-Se utiliza **Docker** para contenerizar los servicios del sistema, facilitando la ejecución del entorno de desarrollo.
+
+Se utiliza Docker para contenerizar los servicios del sistema, facilitando la ejecución y despliegue del entorno.
 
 En particular se dockerizan:
 
-- **PostgreSQL** (base de datos)
-- **pgAdmin** (herramienta de administración de la base de datos)
+- PostgreSQL (base de datos)
+- pgAdmin (herramienta de administración)
+- Backend Spring Boot
+
+Además, el pipeline de CD publica automáticamente imágenes Docker en DockerHub.
