@@ -64,29 +64,129 @@ Durante este periodo se realizaron diferentes ajustes y mejoras técnicas, entre
 - La mantenibilidad del proyecto continúa en un estado positivo.
 - El proyecto logró superar satisfactoriamente el *Quality Gate* definido en SonarQube, evidenciando una mejora integral en la calidad del software.
 
-## 8. Cobertura de pruebas
-##  Métricas de Calidad
-
-### Cobertura de Código (JaCoCo)
-
-
-
-| Paquete       | Cobertura de líneas |
-|---------------|---------------------|
-| service       | 1%                  |
-| controller    | 50%                 |
-| model         | 18%                 |
-| repository    | 0%                  |
-| **Total**     | **21% < 80%**       |
-
-> ⚙️ Reporte generado automáticamente en cada push a `develop`/`main`.  
-> 📥 Descarga el artefacto `jacoco-report` en la pestaña **Actions** de GitHub.
-
-### Interpretación
-- ✅ **≥ 80%** → Cobertura aceptable, el pipeline pasa.
-- ❌ **< 80%** → El pipeline falla automáticamente en el stage de Cobertura.
-
 ## 8.2 Métricas Adicionales
+
+### Cobertura de Código con JaCoCo
+
+Se implementó una métrica de cobertura de código utilizando JaCoCo integrado dentro del pipeline CI en GitHub Actions. Esta métrica complementa el análisis realizado por SonarQube, permitiendo obtener información detallada sobre la ejecución de pruebas automatizadas y el nivel de cobertura alcanzado en el código fuente.
+
+*¿Qué mide?*
+
+JaCoCo mide el porcentaje de código ejecutado durante las pruebas automatizadas, incluyendo:
+
+- Cobertura de instrucciones.
+- Cobertura de ramas condicionales.
+- Métodos ejecutados.
+- Líneas cubiertas por pruebas.
+- Complejidad ciclomática.
+- Clases cubiertas.
+
+El objetivo principal es garantizar que las funcionalidades críticas del sistema estén siendo validadas mediante pruebas unitarias e integradas.
+
+*Implementación*
+
+La medición de cobertura se realiza mediante:
+
+- Maven JaCoCo Plugin
+- Spring Boot Test
+- JUnit
+- GitHub Actions CI
+- Reportes HTML automáticos
+
+Dentro del pipeline CI se ejecuta:
+
+```
+mvn verify
+mvn jacoco:check
+```
+
+Posteriormente, el reporte generado es almacenado como artefacto del pipeline.
+
+*Resultado Generado*
+
+<img width="855" height="492" alt="image" src="https://github.com/user-attachments/assets/edec8ddd-d5bc-4b1b-ba82-d040af119f20" />
+
+JaCoCo genera reportes detallados por clase, permitiendo identificar exactamente qué partes del código fueron ejecutadas durante las pruebas.
+
+Ejemplo de reporte generado:
+
+- Cobertura por instrucciones.
+- Cobertura de ramas.
+- Métodos cubiertos.
+- Líneas ejecutadas y no ejecutadas.
+- Complejidad de cada clase.
+
+Esto permite detectar clases con baja cobertura y priorizar nuevas pruebas automatizadas.
+
+*Interpretación*
+
+Una alta cobertura de pruebas permite:
+
+- Detectar errores tempranamente.
+- Reducir regresiones.
+- Mejorar la mantenibilidad.
+- Incrementar la confiabilidad del sistema.
+- Validar automáticamente cambios antes de producción.
+
+Actualmente, el proyecto presenta una cobertura superior al 90%, lo que evidencia un alto nivel de validación automática del código.
+
+### Análisis Estático Checkstyle
+
+Se implementó una validación automática de calidad de código utilizando Checkstyle dentro del pipeline CI/CD. Esta herramienta complementa el análisis de SonarQube verificando el cumplimiento de estándares de codificación y buenas prácticas en Java.
+
+*¿Qué mide?*
+Checkstyle analiza el código fuente para detectar problemas relacionados con:
+
+- Convenciones de nombres.
+- Formato e indentación.
+- Uso correcto de llaves y espacios.
+- Longitud de métodos y clases.
+- Imports innecesarios.
+- Estructura y estilo del código.
+- Cumplimiento de estándares de programación.
+
+*Implementación*
+
+La validación se realiza mediante:
+
+- Maven Checkstyle Plugin
+- Reglas de estilo configuradas para Java
+- GitHub Actions CI/CD
+
+Dentro del pipeline CI se ejecuta:
+
+```
+mvn checkstyle:check
+```
+
+El resultado del análisis es exportado automáticamente en formato XML y almacenado como artefacto del pipeline.
+
+*Resultado Generado*
+
+<img width="868" height="477" alt="image" src="https://github.com/user-attachments/assets/02ab4f46-a7d7-493e-9508-eabc80947895" />
+
+Checkstyle genera un archivo XML con el listado de archivos analizados y las validaciones realizadas sobre cada clase del proyecto.
+
+El reporte incluye:
+
+- Archivos inspeccionados.
+- Advertencias de estilo.
+- Errores de formato.
+- Posibles incumplimientos de estándares.
+
+Este análisis permite mantener uniformidad en el código y facilitar su mantenibilidad a largo plazo.
+
+*Interpretación*
+
+El análisis estático permite:
+
+- Mantener estándares de calidad de desarrollo.
+- Detectar problemas de estilo antes de producción.
+- Mejorar la legibilidad del código.
+- Facilitar el trabajo colaborativo.
+- Reducir deuda técnica.
+
+La integración de Checkstyle en el pipeline garantiza que cada cambio realizado en el proyecto sea validado automáticamente antes de ser integrado.
 
 ### Latencia
 
