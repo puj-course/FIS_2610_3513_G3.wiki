@@ -134,9 +134,7 @@ En este caso, el resultado estuvo influenciado principalmente por el rendimiento
 
 *Cambios Implementados*
 
-El umbral de latencia se ajustó de: 500 ms
-
-A: 1000 ms
+El umbral de latencia se ajustó de: 500 ms a: 1000 ms
 
 Esto permitió mantener una validación realista del rendimiento y evitar falsos positivos en el pipeline.
 
