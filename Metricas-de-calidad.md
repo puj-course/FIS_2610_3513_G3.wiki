@@ -64,7 +64,7 @@ Durante este periodo se realizaron diferentes ajustes y mejoras técnicas, entre
 - La mantenibilidad del proyecto continúa en un estado positivo.
 - El proyecto logró superar satisfactoriamente el *Quality Gate* definido en SonarQube, evidenciando una mejora integral en la calidad del software.
 
-## 8.2 Cobertura de pruebas
+## 8. Cobertura de pruebas
 ##  Métricas de Calidad
 
 ### Cobertura de Código (JaCoCo)
@@ -86,7 +86,7 @@ Durante este periodo se realizaron diferentes ajustes y mejoras técnicas, entre
 - ✅ **≥ 80%** → Cobertura aceptable, el pipeline pasa.
 - ❌ **< 80%** → El pipeline falla automáticamente en el stage de Cobertura.
 
-## 8.3 Métricas Adicionales
+## 8.2 Métricas Adicionales
 
 ### Latencia
 
@@ -151,4 +151,4 @@ Esta métrica permite:
 - Prevenir endpoints lentos antes de producción.
 - Fortalecer el proceso de integración continua.
 
-## 8.4 Estado del proyecto por sprint
+## 8.3 Estado del proyecto por sprint
