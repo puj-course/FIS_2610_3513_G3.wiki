@@ -6,8 +6,6 @@ El análisis permitió identificar métricas relacionadas con seguridad, manteni
 
 Los resultados muestran un buen desempeño en mantenibilidad y duplicación de código, mientras que aún existen oportunidades de mejora en aspectos de seguridad, confiabilidad y cobertura de pruebas automatizadas.
 
-<img width="1542" height="736" alt="image" src="https://github.com/user-attachments/assets/845d2e75-4dbd-433b-b96f-12818860e63c" />
-
 ### Resumen de métricas obtenidas
 
 | Métrica | Resultado | Estado / Observación |
@@ -30,6 +28,41 @@ Los resultados muestran un buen desempeño en mantenibilidad y duplicación de c
 > **Objetivo esperado de cobertura:** alcanzar un **80% o más** de cobertura de pruebas.
 
 > **Objetivo esperado para Security y Reliability:** mejorar las calificaciones actuales hasta niveles **A o B**, reduciendo la cantidad de issues detectados.
+
+### Actualización de resultados de SonarQube
+
+Dos semanas después de la implementación inicial de métricas de calidad, se realizó una nueva ejecución de análisis en SonarQube sobre el proyecto *EntregaYa*.  
+
+Los resultados evidencian una mejora significativa en la calidad general del software, especialmente en cobertura de pruebas, seguridad y confiabilidad.
+
+Durante este periodo se realizaron diferentes ajustes y mejoras técnicas, entre ellas:
+
+- Implementación de nuevas pruebas unitarias para aumentar la cobertura del código.
+- Corrección de problemas de seguridad relacionados con manejo de *secrets*, contraseñas expuestas y configuraciones de pipelines.
+- Refactorización y corrección de errores que afectaban la confiabilidad del sistema.
+- Mejoras menores de mantenibilidad y optimización del código existente.
+
+<img width="1421" height="849" alt="image" src="https://github.com/user-attachments/assets/d93d9bba-2f21-4d65-98b9-86a6a1a23f1a" />
+
+
+### Resumen actualizado de métricas obtenidas
+
+| Métrica | Resultado actual | Estado / Observación |
+|---|---|---|
+| Security | 0 issues | Calificación A. No se detectan vulnerabilidades abiertas. |
+| Reliability | 0 issues | Calificación A. Se corrigieron problemas que podían generar fallos en ejecución. |
+| Maintainability | 118 issues | Calificación A. Se mantiene un buen nivel de mantenibilidad del código. |
+| Coverage | 91.1% | Cobertura de pruebas muy satisfactoria gracias a la implementación de pruebas unitarias. |
+| Duplications | 1.7% | Bajo nivel de duplicación de código. |
+| Accepted Issues | 0 | No existen issues aceptados sin corregir. |
+| Security Hotspots | 0 | No existen puntos de revisión de seguridad pendientes. |
+
+### Observaciones generales
+
+- La cobertura de pruebas aumentó considerablemente, superando el objetivo inicial del 80%.
+- Las métricas de seguridad y confiabilidad alcanzaron calificación A luego de la corrección de issues detectados anteriormente.
+- La mantenibilidad del proyecto continúa en un estado positivo.
+- El proyecto logró superar satisfactoriamente el *Quality Gate* definido en SonarQube, evidenciando una mejora integral en la calidad del software.
 
 ## 8.2 Cobertura de pruebas
 ##  Métricas de Calidad
