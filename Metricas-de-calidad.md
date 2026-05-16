@@ -252,3 +252,19 @@ Esta métrica permite:
 - Fortalecer el proceso de integración continua.
 
 ## 8.3 Estado del proyecto por sprint
+
+Para este proyecto se implementaron un total de siete milestone y 320 issues, a continuación se muestra la relación entre milestones e issues asignados para cada uno de los 14 sprints trabajados: 
+
+<img width="797" height="702" alt="image" src="https://github.com/user-attachments/assets/695af714-12dc-4187-b9a5-2204bbf9a62f" />
+
+Se trabajaron un total de 54 Historias de Usuario con un promedio de 3,9 por cada sprint, a continuación se presentan las graficas de trazabilidad de estas a lo largo del desarrollo del proyecto: 
+
+<img width="801" height="449" alt="image" src="https://github.com/user-attachments/assets/494daafa-27d5-4932-9af8-4db744d19c67" />
+
+<img width="805" height="455" alt="image" src="https://github.com/user-attachments/assets/7b83792e-db7e-4c84-81a9-cad3bd360f09" />
+
+Por ultimo, se realizaron un total de 696 commits en todo el desarrollo, contando con un promedio de 49,7 commits para cada sprint, como se muestra a continuación:
+
+<img width="446" height="254" alt="image" src="https://github.com/user-attachments/assets/db059f1c-503c-459d-9426-bf11d4ee60e6" />
+
+
